@@ -1,6 +1,6 @@
 cask "xiaoxizongguan" do
   version "6.0.0"
-  sha256 "948732deb72c41c8c7fdf7bc7e32cb356aa6c832f7a906e58761cca385d5d971"
+  sha256 "372a3a5837c52ad4e1376891e7f63ed5455db25f73a4e82b272d39493a1100aa"
 
   url "https://github.com/a3152557994-ship-it/tabpulse/releases/download/v#{version}/XiaoXiZongGuan-CN-macOS.dmg"
   name "消息总管"
