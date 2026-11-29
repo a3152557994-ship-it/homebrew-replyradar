@@ -1,6 +1,6 @@
 cask "replyradar" do
   version "6.0.0"
-  sha256 "2bc6076370df159188a30f7b70122b045faf71d27366b02da81bfa782de17ac4"
+  sha256 "1c8ae9a6d34f8abef54894f93caa5ad5016305972f212a4e366beed6bd769bdf"
 
   url "https://github.com/a3152557994-ship-it/tabpulse/releases/download/v#{version}/ReplyRadar-EN-macOS.dmg"
   name "ReplyRadar"
